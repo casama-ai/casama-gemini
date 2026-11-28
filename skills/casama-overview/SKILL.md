@@ -77,7 +77,7 @@ Developer pages: `/develop/architecture`, `/develop/api`, `/develop/webhooks`, `
 - Casama Cloud API: `https://api.casama.ai` (the CLI's and `@casama/mcp`'s default). Everything is
   under `/v1`.
 - A self-hosted server: its own API address (`https://casama.example.com` in the docs). The
-  install is `git clone https://github.com/stackwares/casama && cd casama && ./install.sh --domain
+  install is `git clone https://github.com/casama-ai/casama && cd casama && ./install.sh --domain
   <domain>` (or `--local` to try it on one machine). Self-hosted has no paywall; billing is off.
 - `GET /v1/config` (no auth) tells a client where to sign in (`supabase_url`,
   `supabase_anon_key`), the `api_version`, and whether `billing_enabled`.

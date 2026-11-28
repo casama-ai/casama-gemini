@@ -4,7 +4,7 @@ Give [Casama](https://casama.ai) bots tasks from Gemini CLI. Each bot has its ow
 tools and connected apps; risky steps wait for your approval in the Casama app.
 
 ```sh
-gemini extensions install https://github.com/stackwares/casama-gemini
+gemini extensions install https://github.com/casama-ai/casama-gemini
 ```
 
 Then start `gemini` and ask, for example, "Ask my Casama research bot to compare three CRMs for a
@@ -34,4 +34,4 @@ under `mcpServers` with the same names; settings there take precedence over the 
 - Support: support@casama.ai
 
 This repository is generated from `packaging/gemini-cli/` and `agent-kit/skills/` in
-[stackwares/casama](https://github.com/stackwares/casama). Send changes there.
+[casama-ai/casama](https://github.com/casama-ai/casama). Send changes there.

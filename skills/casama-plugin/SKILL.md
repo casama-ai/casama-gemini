@@ -11,7 +11,7 @@ install. People paste its link in a bot's settings under **Plugins**, review wha
 Casama installs that exact commit.
 
 Full page: https://docs.casama.ai/develop/plugins.md. Working example to copy:
-https://github.com/stackwares/casama/tree/main/examples/hello-plugin
+https://github.com/casama-ai/casama/tree/main/examples/hello-plugin
 
 ## Check the gallery first
 
@@ -206,7 +206,7 @@ refused (or warnings under `--strict`). In CI:
 
 ```yaml
 - uses: actions/checkout@v4
-- uses: stackwares/casama/.github/actions/plugin-check@main
+- uses: casama-ai/plugin-check-action@v1
   with:
     path: .   # strict: true by default
 ```
